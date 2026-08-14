@@ -15,6 +15,10 @@ A Python application that fetches real stock market data from the Alpha Vantage 
 - Generate text reports
 - Modular Python project structure
 
+## Example Chart
+
+![AAPL Chart](images/AAPL_chart_2026-08-14_13-06.png)
+
 ## Technologies
 
 - Python
