@@ -1,0 +1,6 @@
+===== STOCK MARKET REPORT =====
+Stock: AAPL
+
+Average close: $293.53
+Highest close: $340.08
+Lowest close: $246.63
